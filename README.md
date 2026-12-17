@@ -68,7 +68,7 @@ The global accounting, spend management, and FP&A software market—which underp
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation platform used to auto-tag incoming invoices, sync corporate card transactions, and alert department heads on budget thresholds.
@@ -150,3 +150,12 @@ Thank you for exploring **Awesome Department & Cost Center Tracking**! 🙌 If y
 - 📢 **Sharing** it with your finance, FP&A, or engineering teams
 
 ☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Department-Cost-Center-Tracking&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Department-Cost-Center-Tracking_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Department-Cost-Center-Tracking_growth.svg">
+  </picture>
+</a>
